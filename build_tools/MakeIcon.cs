@@ -5,7 +5,7 @@
 // Génère l'icône de l'application (assets/icon.ico et assets/icon.png).
 //
 // Le motif évoque une mise à jour : une flèche circulaire blanche autour d'une
-// flèche montante, sur une pastille violette (celle de HAIC et TwinCATPlus). Le rendu est fait
+// flèche montante, sur une pastille violette (celle de HAICtor et TwinCATPlus). Le rendu est fait
 // en 1024 px puis réduit, ce qui donne des bords nets à toutes les tailles.
 //
 // Exécuter depuis la racine du projet : dotnet run build_tools/MakeIcon.cs
