@@ -1,0 +1,16 @@
+{
+  "nom": "UtilitiesManager",
+  "version": { "fichier": "Versions.props", "xml": "UtilitiesManagerVersion" },
+  "changelog": "CHANGELOG.md",
+  "controles": [
+    "dotnet test UtilitiesManager.slnx -c Release"
+  ],
+  "construction": [
+    "build.cmd"
+  ],
+  "fichiers": [
+    "dist\\UtilitiesManager.exe"
+  ],
+  "empreintes": true,
+  "titre": "UtilitiesManager {numero}"
+}
