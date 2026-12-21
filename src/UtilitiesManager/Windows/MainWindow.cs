@@ -449,7 +449,7 @@ public sealed class MainWindow : ThemedWindow
 
         _settings.Children.Add(Section(L.T("UtilitiesManager updates")));
         _settings.Children.Add(Ui.Check(L.T("Show the release notes"), settings.ShowReleaseNotes, v => Save(() => settings.ShowReleaseNotes = v)));
-        _settings.Children.Add(Ui.Check(L.T("Offer test versions (prereleases)"), settings.IncludePrereleases, v => Save(() => settings.IncludePrereleases = v)));
+        _settings.Children.Add(Ui.Check(L.T("Include test versions"), settings.IncludePrereleases, v => Save(() => settings.IncludePrereleases = v)));
 
         _settings.Children.Add(Section(L.T("Display")));
         _settings.Children.Add(Ui.Row(L.T("Theme"), Ui.Choices([(ThemeManager.System, L.T("System")), (ThemeManager.Light, L.T("Light")), (ThemeManager.Dark, L.T("Dark"))],

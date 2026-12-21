@@ -33,7 +33,7 @@ public sealed class UpdateService(GitHubRepositoryClient client)
     public async Task<AvailableUpdate?> CheckAsync(SemVersion current, bool includePrereleases, string? skippedVersion, bool manual,
                                                    CancellationToken cancellation = default)
     {
-        var releases = await client.GetReleasesAsync(cancellation: cancellation).ConfigureAwait(false);
+        var releases = await client.GetReleasesAsync(10, cancellation).ConfigureAwait(false);
         var best = SelectUpdate(releases, current, includePrereleases);
         if (best is null)
         {

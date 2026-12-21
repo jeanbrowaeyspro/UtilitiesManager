@@ -289,7 +289,7 @@ internal static class FrenchCatalog
         ["Start menu shortcut"] = "Raccourci dans le menu Démarrer",
         ["UtilitiesManager updates"] = "Mises à jour de UtilitiesManager",
         ["Show the release notes"] = "Afficher les nouveautés",
-        ["Offer test versions (prereleases)"] = "Proposer les versions d'essai (préversions)",
+        ["Include test versions"] = "Inclure les versions d'essai",
         ["Display"] = "Affichage",
         ["GitHub sign-in is not available in this version.\n\nImport the profile file instead."] =
             "La connexion à GitHub n'est pas disponible dans cette version.\n\nImporter plutôt le fichier de profil.",
@@ -325,7 +325,6 @@ internal static class FrenchCatalog
         ["Download address"] = "Adresse de téléchargement",
         ["Known version"] = "Version connue",
         ["Release file pattern"] = "Motif du fichier de la release",
-        ["Accept prereleases"] = "Accepter les préversions",
         ["Installer path pattern"] = "Motif du chemin de l'installeur",
         ["Install folder"] = "Dossier d'installation",
         ["Install command"] = "Commande d'installation",

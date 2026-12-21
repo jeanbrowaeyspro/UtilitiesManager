@@ -78,7 +78,7 @@ public sealed class ProgramEditorWindow : ThemedWindow
         Text(form, L.T("Download address"), [S.Zip, S.Download], e => e.Url, (e, v) => e.Url = v);
         Text(form, L.T("Known version"), [S.Zip, S.Download], e => e.Version, (e, v) => e.Version = v);
         Text(form, L.T("Release file pattern"), [S.GitHub], e => e.AssetPattern, (e, v) => e.AssetPattern = v);
-        Flag(form, L.T("Accept prereleases"), [S.GitHub], e => e.Prerelease, (e, v) => e.Prerelease = v);
+        Flag(form, L.T("Include test versions"), [S.GitHub], e => e.Prerelease, (e, v) => e.Prerelease = v);
         Text(form, L.T("Installer path pattern"), [S.Chocolatey], e => e.InstallerPattern, (e, v) => e.InstallerPattern = v);
         Text(form, L.T("Install folder"), [S.GitHub, S.Zip, S.Download], e => e.InstallDir, (e, v) => e.InstallDir = v);
         Text(form, L.T("Install command"), [S.Command], e => e.InstallCommand, (e, v) => e.InstallCommand = v);

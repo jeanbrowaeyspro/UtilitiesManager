@@ -76,6 +76,15 @@ public partial class ToolTests
         Assert.Equal("1.3.0-beta", UpdateService.SelectUpdate(releases, current, includePrereleases: true)!.Version.ToString());
         Assert.Null(UpdateService.SelectUpdate(releases, SemVersion.Parse("1.1.0"), includePrereleases: false));
         Assert.True(SemVersion.Parse("0.0.1").IsTestVersion);
+        // Comparaison indice par indice : 2.8 < 2.8.1 < 2.8.2 < 2.9, essai X.Y.n et livraison X.Y.
+        Assert.True(SemVersion.Parse("2.8") < SemVersion.Parse("2.8.1"));
+        Assert.True(SemVersion.Parse("2.8.2") < SemVersion.Parse("2.9"));
+        Assert.True(SemVersion.Parse("2.8.10") > SemVersion.Parse("2.8.9"));
+        GitHubRelease[] essais = [Release("v1.1"), Release("v1.1.1", prerelease: true), Release("v1.1.2", prerelease: true)];
+        Assert.Equal("1.1.0", UpdateService.SelectUpdate(essais, SemVersion.Parse("1.0.0"), includePrereleases: false)!.Version.ToString());
+        Assert.Equal("1.1.2", UpdateService.SelectUpdate(essais, SemVersion.Parse("1.0.0"), includePrereleases: true)!.Version.ToString());
+        Assert.Equal("1.1.2", UpdateService.SelectUpdate(essais, SemVersion.Parse("1.1.1"), includePrereleases: true)!.Version.ToString());
+        Assert.Null(UpdateService.SelectUpdate(essais, SemVersion.Parse("1.1.2"), includePrereleases: true));
     }
 
     [Fact]
