@@ -101,5 +101,6 @@ n'est nécessaire.
 
 ## Développement
 
-`build.cmd` produit `dist\UtilitiesManager.exe` et son empreinte `.sha256`. Une étiquette `vX.Y.n` (version
-d'essai) ou `vX.Y` (livraison) publie la version sur GitHub (`.github\workflows\release.yml`).
+`build.cmd` produit `dist\UtilitiesManager.exe` et son empreinte `.sha256`. Les versions se publient depuis
+la branche `essai` par `publier.cmd` (réglages dans `publication.json`) : essai `X.Y.n` en préversion, livraison
+`X.Y` qui avance aussi `main`. Règle : skill `publication-versions`.

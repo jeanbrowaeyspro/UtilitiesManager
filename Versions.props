@@ -1,7 +1,7 @@
 <Project>
   <!-- Version du produit : X.Y.n pour une version d'essai (branche essai), X.Y.0 pour une livraison (main).
-       L'étiquette git (vX.Y.n ou vX.Y) doit correspondre : le workflow de publication le vérifie. -->
+       Le script commun de publication (publier.cmd) en déduit l'étiquette. -->
   <PropertyGroup>
-    <UtilitiesManagerVersion>1.1.0</UtilitiesManagerVersion>
+    <UtilitiesManagerVersion>1.1.1</UtilitiesManagerVersion>
   </PropertyGroup>
 </Project>
