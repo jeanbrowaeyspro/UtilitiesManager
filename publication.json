@@ -6,7 +6,7 @@
     "dotnet test UtilitiesManager.slnx -c Release"
   ],
   "construction": [
-    "build.cmd"
+    ".\\build.cmd"
   ],
   "fichiers": [
     "dist\\UtilitiesManager.exe"
