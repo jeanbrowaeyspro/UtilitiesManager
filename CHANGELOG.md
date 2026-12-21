@@ -1,5 +1,14 @@
 # Nouveautés
 
+## [1.2] - 2026-12-21
+
+Livraison qui reprend la version d'essai 1.1.1.
+
+### Modifié
+- Mise à jour de l'outil : case "Inclure les versions d'essai" (décochée par défaut), qui remplace "Proposer les versions d'essai (préversions)". La recherche ne retient que la dernière version en ligne selon la case, comparée indice par indice (2.8 < 2.8.1 < 2.9).
+- Fenêtre d'un logiciel publié sur GitHub : "Accepter les préversions" devient "Inclure les versions d'essai".
+- Recherche d'une mise à jour de UtilitiesManager sur les 10 dernières releases en ligne, pour trouver une version publiée après une version d'essai exclue.
+
 ## [1.1.1] - 2026-12-21
 
 ### Modifié
